@@ -119,6 +119,56 @@ name1 + ',' + name2 + ',' + name3
 </details></details>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp; 8.2 String Slicing
+<details><summary>51764</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the str that consists of the first four characters of the str associated with s.
+<details><summary>answer:key:</summary>
+
+```python
+s[:4]
+```
+</details></details>
+
+<details><summary>51765</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the str that consists of the second through fifth characters of the str associated with s.
+<details><summary>answer:key:</summary>
+
+```python
+s[1:5]
+```
+</details></details>
+
+<details><summary>51771</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the str consisting of all the characters (starting with the sixth) of the str associated with s.
+<details><summary>answer:key:</summary>
+
+```python
+s[5:]
+```
+</details></details>
+
+<details><summary>51851</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume that name is a variable of type String that has been assigned a value. Write an expression whose value is a String containing the first character of the value of name. So if the value of name were "Smith" the expression's value would be "S".
+<details><summary>answer:key:</summary>
+
+```python
+name[0]
+```
+</details></details>
+
+<details><summary>51772</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that s refers to a string, write an expression that evaluates to a string that is a substring of s and that consists of all the characters of s from its start through its ninth character.
+<details><summary>answer:key:</summary>
+
+```python
+s[:9]
+```
+</details></details>
+
 #### &nbsp;&nbsp;&nbsp;&nbsp; 8.3 Testing, Searching, and Manipulating Strings
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: Loops and Strings
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: String Conversions
