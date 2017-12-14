@@ -170,5 +170,85 @@ s[:9]
 </details></details>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp; 8.3 Testing, Searching, and Manipulating Strings
+<details><summary>51757</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression that evaluates to True if the str associated with s starts with "p".
+<details><summary>answer:key:</summary>
+
+```python
+s[0] == 'p'
+```
+</details></details>
+
+<details><summary>51767</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is True if all the letters in the str associated with s are upper case.
+<details><summary>answer:key:</summary>
+
+```python
+s.isupper()
+```
+</details></details>
+
+<details><summary>51758</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression that returns False if the str associated with s begins with "ecto".
+<details><summary>answer:key:</summary>
+
+```python
+s[:4] != 'ecto'
+```
+</details></details>
+
+<details><summary>51759</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression that returns True if the str associated with s ends with "ism".
+<details><summary>answer:key:</summary>
+
+```python
+s[-3:] == 'ism'
+```
+</details></details>
+
+<details><summary>51766</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is True if all the letters in the str associated with s are all lower case.
+<details><summary>answer:key:</summary>
+
+```python
+s.islower()
+```
+</details></details>
+
+<details><summary>51769</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable s associated with a str, write an expression whose value is a str that is identical except that all the letters in it are upper-case. Thus, if the str associated with s were "McGraw15", the value of the expression would be "MCGRAW15".
+<details><summary>answer:key:</summary>
+
+```python
+s.upper()
+```
+</details></details>
+
+<details><summary>51770</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the same as the str associated with s but with all lower caseletters. Thus, if the str associated with s were "McGraw15", the value of the expression would be "mcgraw15".
+<details><summary>answer:key:</summary>
+
+```python
+s.lower()
+```
+</details></details>
+
+<details><summary>51773</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given variables first and last, each of which is associated with a str, representing a first and a last name, respectively. Write an expression whose value is a str that is a full name of the form "Last, First". So, if first were associated with "alan" and last with "turing", then your expression would be "Turing,Alan". (Note the capitalization! Note: no spaces!) And if first and last were "Florean" and "fortescue" respectively, then your expression's value would be "Fortescue,Florean".
+<details><summary>answer:key:</summary>
+
+```python
+last[0].upper() + last[1:].lower() + ',' + first[0].upper() + first[1:].lower()
+```
+</details></details>
+
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: Loops and Strings
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: String Conversions
