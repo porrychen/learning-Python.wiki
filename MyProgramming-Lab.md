@@ -251,4 +251,181 @@ last[0].upper() + last[1:].lower() + ',' + first[0].upper() + first[1:].lower()
 </details></details>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: Loops and Strings
+
+<details><summary>51271</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the strings s1 and s2 that are of the same length, create a new string consisting of the first character of s1 followed by the first character of s2, followed by the second character of s1, followed by the second character of s2, and so on (in other words the new string should consist of alternating characters of s1 and s2). For example, if s1 contained "hello" and s2 contained "world", then the new string should contain "hweolrllod". Associate the new string with the variable s3.
+<details><summary>answer:key:</summary>
+
+```python
+s3 = ''
+index = 0
+
+while index < len(s1):
+	s3 += s1[index] + s2[index]
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51272</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the strings s1 and s2 that are of the same length, create a new string consisting of the last character of s1 followed by the last character of s2, followed by the second to last character of s1, followed by the second to last character of s2, and so on (in other words the new string should consist of alternating characters of the reverse of s1 and s2). For example, if s1 contained hello" and s2 contained "world", then the new string should contain "odlllreohw". Assign the new string to the variable s3.
+<details><summary>answer:key:</summary>
+
+```python
+s3 = ''
+index = len(s1) - 1
+
+while index >= 0:
+	s3 += s1[index] + s2[index]
+
+	index -= 1
+```
+</details></details>
+
+<details><summary>51273</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the strings s1 and s2, not necessarily of the same length, create a new string consisting of alternating characters of s1 and s2 (that is, the first character of s1 followed by the first character of s2, followed by the second character of s1, followed by the second character of s2, and so on. Once the end of either string is reached, no additional characters are added. For example, if s1 contained "abc" and s2 contained "uvwxyz", then the new string should contain "aubvcw". Assign the new string to the variable s3.
+<details><summary>answer:key:</summary>
+
+```python
+s3 = ''
+
+len1 = len(s1)
+len2 = len(s2)
+
+length = len1 if len1 < len2 else len2
+
+index = 0
+
+while index < length:
+	s3 += s1[index] + s2[index]
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51274</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the strings s1 and s2, not necessarily of the same length, create a new string consisting of alternating characters of s1 and s2 (that is, the first character of s1 followed by the first character of s2, followed by the second character of s1, followed by the second character of s2, and so on. Once the end of either string is reached, the remainder of the longer string is added to the end of the new string. For example, if s1 contained "abc" and s2 contained "uvwxyz", then the new string should contain "aubvcwxyz". Associate the new string with the variable s3.
+<details><summary>answer:key:</summary>
+
+```python
+s3 = ''
+
+len1 = len(s1)
+len2 = len(s2)
+
+length = len1 if len1 < len2 else len2
+
+index = 0
+
+while index < length:
+	s3 += s1[index] + s2[index]
+
+	index += 1
+
+s3 += s1[length: ] if len1 > len2 else s2[length: ]
+```
+</details></details>
+
+<details><summary>51279</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assign True to the variable has_dups if the string s1 has any duplicate character (that is if any character appears more than once) and False otherwise
+<details><summary>answer:key:</summary>
+
+```python
+has_dups = False
+
+s2 = ''
+for value in s1:
+	if value not in s2:
+		s2 += value
+	else:
+		has_dups = True
+		break
+```
+</details></details>
+
+<details><summary>51006</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable t that is associated with a tuple whose elements are strings, write some statements that use a while loop to count the number of tuple elements that are 4-character strings and associate that number with the variable four_letter_word_count.
+<details><summary>answer:key:</summary>
+
+```python
+four_letter_word_count = 0
+index = 0
+
+while index < len(t):
+	if len(t[index]) == 4:
+		four_letter_word_count += 1
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51002</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable s that is associated with the empty string, write some statements that use a while loop to associate s with a string consisting of exactly 777 asterisks*
+<details><summary>answer:key:</summary>
+
+```python
+count = 0
+
+while count < 777:
+	s += '*'
+
+	count += 1
+```
+</details></details>
+
+<details><summary>51003</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable n that is associated with a positive integer and a variable s that is associated with the empty string, write some statements that use a while loop to associate s with a string consisting of exactly n asterisks* . (So if n were associated with 6 then s would, in the end, be associated with "******" .
+<details><summary>answer:key:</summary>
+
+```python
+index = 0
+
+while index < n:
+	s += '*'
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51004</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable n that is associated with a positive integer and a variable s that is associated with the empty string, write some statements that use a while loop to associate s with a string consisting of exactly 2n asterisks * . (So if n were associated with 4 then s would, in the end, be associated with "********" .
+<details><summary>answer:key:</summary>
+
+```python
+index = 0
+
+while index < n:
+	s += '*' * 2
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51005</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable s that is associated with non-empty string, write some statements that use a while loop to associate a variable vowel_count with the number of lower-case vowels ("a","e","i","o","u") in the string .
+<details><summary>answer:key:</summary>
+
+```python
+vowel_count = 0
+
+index = 0
+
+while index < len(s):
+	if s[index] in ("a","e","i","o","u"):
+		vowel_count += 1
+
+	index += 1
+```
+</details></details>
+
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: String Conversions
