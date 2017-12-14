@@ -58,6 +58,37 @@ s[-3]
 ```
 </details></details>
 
+<details><summary>51754</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression that is the concatenation of the strings "Hello" and "World".
+<details><summary>answer:key:</summary>
+
+```py
+'Hello' + 'World'
+```
+</details></details>
+
+<details><summary>51838</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a String variable address, write a String expression consisting of the string "http://" concatenated with the variable's String value. So, if the variable refers to "www.turingscraft.com", the value of the expression would be "http://www.turingscraft.com".
+<details><summary>answer:key:</summary>
+
+```py
+"http://" + address
+```
+</details></details>
+
+<details><summary>51839</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression that concatenates the String variable suffix onto the end of the String variable prefix .
+<details><summary>answer:key:</summary>
+
+```py
+prefix + suffix
+```
+</details></details>
+
+
 #### &nbsp;&nbsp;&nbsp;&nbsp; 8.2 String Slicing 
 #### &nbsp;&nbsp;&nbsp;&nbsp; 8.3 Testing, Searching, and Manipulating Strings 
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: Loops and Strings 
