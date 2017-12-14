@@ -429,3 +429,63 @@ while index < len(s):
 </details></details>
 
 #### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: String Conversions
+<details><summary>51750</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the result of converting the int value 42 to a str (consisting of the digit 4 followed by the digit 2).
+<details><summary>answer:key:</summary>
+
+```python
+str(42)
+```
+</details></details>
+
+<details><summary>51751</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the result of converting the int value associated with x to a str. So if 582 was the int associated with x you would be converting it to the str "582".
+<details><summary>answer:key:</summary>
+
+```python
+str(x)
+```
+</details></details>
+
+<details><summary>51752</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the result of converting the str value associated with s to an int value. So if s were associated with "41" then the resulting int would be 41.
+<details><summary>answer:key:</summary>
+
+```python
+int(s)
+```
+</details></details>
+
+<details><summary>51753</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression whose value is the arithmetic sum of the int associated with x, and the all-digit str associated with s. (Hint: you will need to convert the str to an int.)
+<details><summary>answer:key:</summary>
+
+```python
+x + int(s)
+```
+</details></details>
+
+<details><summary>51026</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement to set the value of the variable popStr to a string representation of the value referenced by the variable pop.
+<details><summary>answer:key:</summary>
+
+```python
+popStr = str(pop)
+```
+</details></details>
+
+<details><summary>51024</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume the variable date has been set to a string value of the form mm/dd/yyyy, for example 09/08/2010. (Actual numbers would appear in the string.) Write a statement to assign to a variable named dayStr the characters in date that contain the day. Then set a variable day to the integer value corresponding to the two digits in dayStr.
+<details><summary>answer:key:</summary>
+
+```python
+dayStr = date[3: 5]
+day = int(dayStr)
+```
+</details></details>
