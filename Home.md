@@ -1,6 +1,6 @@
 Welcome to the learning-Python wiki!
 
-Chapter 5 Functions 
+[Chapter 5 Functions ](https://github.com/porrychen/learning-Python/wiki/Chapter-5-Function)
 
 
 a_list = [5, 2, 9, 190, 1]
