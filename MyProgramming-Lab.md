@@ -1,26 +1,27 @@
-Starting Out with Python
+# Starting Out with Python
 
-MPL Warmup
 
-Chapter 1 Introduction to Computers and Programming 
+### MPL Warmup
 
-Chapter 2 Input, Processing, and Output 
+### Chapter 1 Introduction to Computers and Programming 
 
-Chapter 3 Decision Structures and Boolean Logic 
+### Chapter 2 Input, Processing, and Output 
 
-Chapter 4 Repetition Structures 
+### Chapter 3 Decision Structures and Boolean Logic 
 
-Chapter 5 Functions 
+### Chapter 4 Repetition Structures 
 
-Chapter 6 Files and Exceptions 
+### Chapter 5 Functions 
 
-Chapter 7 Lists and Tuples 
+### Chapter 6 Files and Exceptions 
 
-Chapter 8 More About Strings 
-8.1 Basic String Operations 
-8.2 String Slicing 
-8.3 Testing, Searching, and Manipulating Strings 
-MPL Extra: Loops and Strings 
-MPL Extra: String Conversions 
+### Chapter 7 Lists and Tuples 
+
+### Chapter 8 More About Strings 
+#### &nbsp;&nbsp;&nbsp;&nbsp; 8.1 Basic String Operations 
+#### &nbsp;&nbsp;&nbsp;&nbsp; 8.2 String Slicing 
+#### &nbsp;&nbsp;&nbsp;&nbsp; 8.3 Testing, Searching, and Manipulating Strings 
+#### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: Loops and Strings 
+#### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: String Conversions 
 
 
