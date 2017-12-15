@@ -42,6 +42,237 @@ Turing
 ### Chapter 4 Repetition Structures
 
 ### Chapter 5 Functions
+#### &nbsp;&nbsp;&nbsp;&nbsp; 5.2 Defining and Calling a Function
+<details><summary>51073</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the code to call the function named send_signal. There are no parameters for this function.
+<details><summary>answer:key:</summary>
+
+```python
+send_signal()
+```
+</details></details>
+
+<details><summary>51136</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a definition of the function printDottedLine, which has no parameters and doesn't return anything. The function prints to standard output a single line consisting of 5 periods (".").
+<details><summary>answer:key:</summary>
+
+```python
+def printDottedLine():
+	print(".....")
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 5.5 Passing Arguments to Functions
+<details><summary>51144</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume that print_error_description is a function that expects one int parameter and returns no value. Write a statement that invokes the function print_error_description, passing it the value 14.
+<details><summary>answer:key:</summary>
+
+```python
+print_error_description(14)
+```
+</details></details>
+
+<details><summary>51075</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the code to call a function named send_variable and that expects a single int parameter. Suppose a variable called x refers to an int. Pass this variable as an argument to send_variable.
+<details><summary>answer:key:</summary>
+
+```python
+send_variable(x)
+```
+</details></details>
+
+<details><summary>51075</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the code to call a function named send_variable and that expects a single int parameter. Suppose a variable called x refers to an int. Pass this variable as an argument to send_variable.
+<details><summary>answer:key:</summary>
+
+```python
+send_variable(x)
+```
+</details></details>
+
+<details><summary>51076</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the code to call a function named send_two and that expects two parameters: a float and an int. Invoke this function with 15.955 and 133 as arguments.
+<details><summary>answer:key:</summary>
+
+```python
+send_two(15.955, 133)
+```
+</details></details>
+
+<details><summary>51145</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given print_larger, a function that expects two parameters and returns no value and given two variables, sales1 and sales2, that have already been defined, write a statement that calls print_larger, passing it sales1 and sales2.
+<details><summary>answer:key:</summary>
+
+```python
+print_larger(sales1, sales2)
+```
+</details></details>
+
+<details><summary>51137</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function printGrade, which takes one parameter containing a string value and returns nothing. The function prints "Grade: " followed by the string parameter.
+<details><summary>answer:key:</summary>
+
+```python
+def printGrade(grade):
+	print("Grade:", grade)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 5.7 Introduction to Value-Returning Functions: Generating Random Numbers
+<details><summary>51146</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that add, a function that expects two int parameters and returns their sum, and given that two variables, euro_sales and asia_sales, have already been defined: Write a statement that calls add to compute the sum of euro_sales and asia_sales and that associates this value with a variable named eurasia_sales.
+<details><summary>answer:key:</summary>
+
+```python
+eurasia_sales = add(euro_sales, asia_sales)
+```
+</details></details>
+
+<details><summary>51147</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume that to_the_power_of is a function that expects two int parameters and returns the value of the first parameter raised to the power of the second parameter. Write a statement that calls to_the_power_of to compute the value of cube_side raised to the power of 3 and that associates this value with cube_volume.
+<details><summary>answer:key:</summary>
+
+```python
+cube_volume = to_the_power_of(cube_side, 3)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 5.8 Writing Your Own Value-Returning Functions
+<details><summary>51155</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function twice, that receives an int parameter and returns an int that is twice the value of the parameter.
+<details><summary>answer:key:</summary>
+
+```python
+def twice(value):
+	return value * 2
+```
+</details></details>
+
+<details><summary>51139</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function square which recieves a parameter containing an integer value and returns the square of the value of the parameter.
+<details><summary>answer:key:</summary>
+
+```python
+def square(side):
+	return side ** 2
+```
+</details></details>
+
+<details><summary>51156</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function add, that receives two int parameters and returns their sum.
+<details><summary>answer:key:</summary>
+
+```python
+def add(num1, num2):
+	return num1 + num2
+```
+</details></details>
+
+<details><summary>51105</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a function min that has three str parameters and returns the smallest. (Smallest in the sense of coming first alphabetically, not in the sense of "shortest".)
+<details><summary>answer:key:</summary>
+
+```python
+def min(str1, str2, str3):
+	if str1 < str2 and str1 < str3:
+		return str1
+	elif str2 < str1 and str2 < str3:
+		return str2
+	else:
+		return str3
+```
+</details></details>
+
+<details><summary>51140</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function add which recieves two parameters containing integer values and returns their sum.
+<details><summary>answer:key:</summary>
+
+```python
+def add(int1, int2):
+	return int1 + int2
+```
+</details></details>
+
+<details><summary>51151</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function oneLess which recieves a parameter containing an integer value and returns an integer whose value is one less than the value of the parameter.
+<details><summary>answer:key:</summary>
+
+```python
+def oneLess(value):
+	return value - 1
+```
+</details></details>
+
+<details><summary>51157</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Define a function called isPositive that takes a parameter containing an integer value and returns True if the paramter is positive or False if the parameter is negative or 0.
+<details><summary>answer:key:</summary>
+
+```python
+def isPositive(value):
+	return value > 0
+```
+</details></details>
+
+<details><summary>51159</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Define a function called isSenior that takes a parameter containing an integer value and returns True if the parameter is greater than or equal to 65, and False otherwise.
+<details><summary>answer:key:</summary>
+
+```python
+def isSenior(value):
+	return value >= 65
+```
+</details></details>
+
+<details><summary>51164</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Define a function called isEven that takes a parameter containing an integer value and returns True if the parameter is even, and False otherwise.
+<details><summary>answer:key:</summary>
+
+```python
+def isEven(value):
+	return value % 2 == 0
+```
+</details></details>
+
+<details><summary>51174</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Define a function called min that takes two parameters containing integer values and returns the smaller integer of the two. If they have equal value, return either one.
+<details><summary>answer:key:</summary>
+
+```python
+def min(value1, value2):
+	return value1 if value1 < value2 else value2
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: Composition
+<details><summary>51148</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; max is a function that expects two int parameters and returns the value of the larger one. Two variables, population1 and population2, have already been defined and associated with int values. Write an expression (not a statement!) whose value is the larger of population1 and population2 by calling max.
+<details><summary>answer:key:</summary>
+
+```python
+max(population1, population2)
+```
+</details></details>
 
 ### Chapter 6 Files and Exceptions
 #### &nbsp;&nbsp;&nbsp;&nbsp; 6.1 Introduction to File Input and Output
