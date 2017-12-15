@@ -44,6 +44,140 @@ Turing
 ### Chapter 5 Functions
 
 ### Chapter 6 Files and Exceptions
+#### &nbsp;&nbsp;&nbsp;&nbsp; 6.1 Introduction to File Input and Output
+<details><summary>51182</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Open the file hostdata.txt for reading.
+<details><summary>answer:key:</summary>
+
+```python
+open('hostdata.txt', 'r')
+```
+</details></details>
+
+<details><summary>51185</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement to open the file yearsummary.txt in a way that erases any existing data in the file.
+<details><summary>answer:key:</summary>
+
+```python
+open('yearsummary.txt', 'w')
+```
+</details></details>
+
+<details><summary>51191</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a file named execution.log write the necessary code to add the line "Program Execution Successful" to the end of the file (add the statement on a new line).
+<details><summary>answer:key:</summary>
+
+```python
+f = open('execution.log','a')
+f.write("\nProgram Execution Successful")
+```
+</details></details>
+
+<details><summary>51220</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a file object named output, associate it with a file named yearsummary.txt by opening the file for appending
+<details><summary>answer:key:</summary>
+
+```python
+output = open('yearsummary.txt', 'a')
+```
+</details></details>
+
+<details><summary>51221</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that corpdata is a file object used for reading data and that there is no more data to be read, write the necessary code to complete your use of this object.
+<details><summary>answer:key:</summary>
+
+```python
+corpdata.close()
+```
+</details></details>
+
+<details><summary>51222</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Use the file object output to write the string "3.14159" to a file called pi. Instructor Notes: Important: The filename has no extension. Also, include code to open the file before you write the string into the file. Do not add a newline character to the end of the string.
+<details><summary>answer:key:</summary>
+
+```python
+output = open('pi', 'w')
+output.write('3.14159')
+```
+</details></details>
+
+<details><summary>51223</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Using the file object input, write code that read an integer from a file called rawdata into a variable datum (make sure you assign an integer value to datum). Open the file at the beginning of your code, and close it at the end. Instructor Notes: Important: the filename has no extension.
+<details><summary>answer:key:</summary>
+
+```python
+f = open('rawdata', 'r')
+datum = int(f.read())
+f.close()
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 6.2 Using Loops to Process Files
+<details><summary>51356</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A file named numbers.txt contains an unknown number of lines, each consisting of a single integer. Write some code that computes the sum of all these integers, and stores this sum in a variable name sum. Instructor Notes: Be sure to include code to open and close the file.
+<details><summary>answer:key:</summary>
+
+```python
+sum = 0
+
+f = open('numbers.txt', 'r')
+
+for line in f:
+	sum += int(line)
+```
+</details></details>
+
+<details><summary>51358</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A file named data1.txt contains an unknown number of lines, each consisting of a single integer. Write some code that creates a file named data2.txt and copies all the lines of data1.txt to data2.txt. Instructor Notes: Be sure to include code to open and close both files.
+<details><summary>answer:key:</summary>
+
+```python
+f1 = open('data1.txt', 'r')
+f2 = open('data2.txt', 'w')
+
+for line in f1:
+	f2.write(line)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 6.4 Exceptions
+<details><summary>51362</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Two variables, x and y, supposedly hold strings of digits. Write code that converts these to integers and assigns a variable z the sum of these two integers. Make sure that if either x and y has bad data (that is, not a string of digits), z will be assigned the value of -1. Instructor Notes: Use a try/except statement.
+<details><summary>answer:key:</summary>
+
+```python
+z = 0
+
+try:
+	z += int(x) + int(y)
+except ValueError:
+	z = -1
+```
+</details></details>
+
+<details><summary>51363</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Two variables, num_boys and num_girls, hold the number of boys and girls that have registered for an elementary school. The variable budget holds the number of dollars that have been allocated to the school for the school year. Write code that prints out the per-student budget (dollar spent per student). If a division by zero error takes place, just print out the word "unavailable". Instructor Notes: Use a try/except statement.
+<details><summary>answer:key:</summary>
+
+```python
+try:
+	print(budget / (num_boys + num_girls))
+
+except ZeroDivisionError:
+	print('unavailable')
+```
+</details></details>
 
 ### Chapter 7 Lists and Tuples
 <details><summary>51162</summary>
