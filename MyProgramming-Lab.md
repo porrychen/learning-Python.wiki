@@ -2,6 +2,36 @@
 
 
 ### MPL Warmup
+<details><summary>60002</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CodeLab replaces
+<details><summary>answer:key:</summary>
+
+```python
+ none of the above				# (--the textbook. the instructor. the homework programs.--)
+```
+</details></details>
+
+<details><summary>60001</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; CodeLab is
+<details><summary>answer:key:</summary>
+
+```python
+an online set of interactive exercises with immediate feedback
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; t-turing
+<details><summary>60006</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A British logician, whose last name was ________ was the founder of Computer Science.
+<details><summary>answer:key:</summary>
+
+```python
+Turing
+```
+</details></details>
 
 ### Chapter 1 Introduction to Computers and Programming
 
@@ -16,6 +46,432 @@
 ### Chapter 6 Files and Exceptions
 
 ### Chapter 7 Lists and Tuples
+<details><summary>51162</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write the definition of a function named sum_list that has one parameter, a list whose elements are of type int. The function returns the sum of the elements of the list as an int.
+<details><summary>answer:key:</summary>
+
+```python
+def sum_list(list):
+	sum = 0
+	for value in list:
+		sum += value
+	return sum
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 7.2 Introduction to Lists
+- initialization/creation  
+
+<details><summary>51600</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement that defines plist to be the empty list.
+<details><summary>answer:key:</summary>
+
+```python
+plist = []
+```
+</details></details>
+
+<details><summary>51601</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement that defines plist as the list containing exactly these elements (in order): "spam", "eggs", "vikings" .
+<details><summary>answer:key:</summary>
+
+```python
+plist = ['spam', 'eggs', 'vikings']
+```
+</details></details>
+
+<details><summary>51194</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement that defines the variable denominations, and associates it with a list consisting of the following six elements: 1, 5, 10, 25, 50, 100, in that order.
+<details><summary>answer:key:</summary>
+
+```python
+denominations = [1, 5, 10, 25, 50, 100]
+```
+</details></details>
+
+- indexing
+
+<details><summary>51203</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that plist has been defined to be a list of 30 elements, add 5 to its last element.
+<details><summary>answer:key:</summary>
+
+```python
+plist = []
+```
+</details></details>
+
+<details><summary>51201</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume that a list of integers named salary_steps that contains exactly five elements has been defined. Write a statement that changes the value of the last element in the list to 160000.
+<details><summary>answer:key:</summary>
+
+```python
+salary_steps[4] = 160000
+```
+</details></details>
+
+<details><summary>51195</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable plist, that refers to a non-empty list, write an expression that refers to the first element of the list.
+<details><summary>answer:key:</summary>
+
+```python
+plist[0]
+```
+</details></details>
+
+<details><summary>51200</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume that salary_steps refers to a non-empty list, write a statement that assigns the value 30000 to the first element of this list.
+<details><summary>answer:key:</summary>
+
+```python
+salary_steps[0] = 30000
+```
+</details></details>
+
+<details><summary>51205</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that plist refers to a non-empty list ,write a statement that assigns the int -1 to the last element of the list
+<details><summary>answer:key:</summary>
+
+```python
+plist[len(plist) - 1] = -1
+```
+</details></details>
+
+- length and concatenation
+
+<details><summary>51611</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that plist1 and plist2 both refer to lists, write an expression that evaluates to a list that is the concatenation of plist1 and plist2. Do not modify plist1 or plist2.
+<details><summary>answer:key:</summary>
+
+```python
+plist1 + plist2
+```
+</details></details>
+
+<details><summary>51602</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a list named play_list, write an expression whose value is the length of play_list.
+<details><summary>answer:key:</summary>
+
+```python
+len(play_list)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 7.3 List Slicing
+<details><summary>51613</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that play_list has been defined to be a list, write an expression that evaluates to a new list containing the elements at index 0 through index 4 play_list. Do not modify play_list.
+<details><summary>answer:key:</summary>
+
+```python
+play_list[0:5]
+```
+</details></details>
+
+<details><summary>51615</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that k and j each refer to a non-negative int and that play_list has been defined to be a list with at least j elements, write an expression that evaluates to a new list containing all the elements from the one at index k through the one at index j-1 of list play_list . Do not modify play_list .
+<details><summary>answer:key:</summary>
+
+```python
+play_list[k: j]
+```
+</details></details>
+
+<details><summary>51618</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that worst_offenders has been defined as a list with at least 6 elements, write a statement that defines lesser_offenders to be a new list that contains all the elements from index 5 of worst_offenders and beyond. Do not modify worst_offenders.
+<details><summary>answer:key:</summary>
+
+```python
+lesser_offenders = worst_offenders[5:]
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 7.4 Finding Items in Lists with the in Operator
+<details><summary>51620</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that plist has been defined to be a list, write an expression that evaluates to True if 3 is an element of plist.
+<details><summary>answer:key:</summary>
+
+```python
+3 in plist
+```
+</details></details>
+
+<details><summary>51213</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given: a variable current_members that refers to a list, and a variable member_id that has been defined. Write some code that assigns True to a variable is_a_member if the value associated with member_id can be found in the list associated with current_members, but that otherwise assigns False to is_a_member. Use only current_members, member_id, and is_a_member.
+<details><summary>answer:key:</summary>
+
+```python
+if member_id in current_members:
+	is_a_member = True
+else:
+	is_a_member = False
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 7.5 List Methods and Useful Built-in Functions
+<details><summary>51212</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that a refers to a list, write the necessary code to reverse the elements of the list.
+<details><summary>answer:key:</summary>
+
+```python
+a.reverse()
+```
+</details></details>
+
+<details><summary>51610</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that play_list has been defined to be a list, write a statement that sorts the list.
+<details><summary>answer:key:</summary>
+
+```python
+play_list.sort()
+```
+</details></details>
+
+<details><summary>51603</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable named plist that refers to a list, write a statement that adds another element, 5 to the end of the list.
+<details><summary>answer:key:</summary>
+
+```python
+plist.append(5)
+```
+</details></details>
+
+<details><summary>51609</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that k refers to a non-negative int and that alist has been defined to be a list with at least k+1 elements, write a statement that removes the element at index k.
+<details><summary>answer:key:</summary>
+
+```python
+alist.remove(alist[k])
+```
+</details></details>
+
+<details><summary>51607</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that alist has been defined to be a non-empty list (that is with at least one element), write a statement that removes its first element.
+<details><summary>answer:key:</summary>
+
+```python
+alist.remove(alist[0])
+```
+</details></details>
+
+<details><summary>51275</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the lists list1 and list2 that are of the same length, create a new list consisting of the first element of list1 followed by the first element of list2, followed by the second element of list1, followed by the second element of list2, and so on (in other words the new list should consist of alternating elements of list1 and list2). For example, if list1 contained [1, 2, 3] and list2 contained [4, 5, 6], then the new list should contain [1, 4, 2, 5, 3, 6]. Associate the new list with the variable list3.
+<details><summary>answer:key:</summary>
+
+```python
+index = 0
+list3 = []
+while index < len(list1):
+	list3.append(list1[index])
+	list3.append(list2[index])
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51288</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; In the following sequence, each number (except the first two) is the sum of the previous two number: 0, 1, 1, 2, 3, 5, 8, 13, .... This sequence is known as the Fibonacci sequence. Given the positive integer n create a list consisting of the portion of the Fibonacci sequence less than or equal to n. For example, if n is 6, then the list would be [0, 1, 1, 2, 3, 5] and if n is 1, then the list would be [0, 1, 1]. Associate the list with the variable fib.
+<details><summary>answer:key:</summary>
+
+```python
+fib = [0, 1]
+
+index = 1
+
+while fib[index] + fib[index - 1] <= n:
+	fib.append(fib[index] + fib[index - 1])
+
+	index += 1
+```
+</details></details>
+
+<details><summary>51295</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the lists, lst1 and lst2, create a new sorted list consisting of all the elements of lst1 that also appears in lst2. For example, if lst1 is [4, 3, 2, 6, 2] and lst2 is [1, 2, 4], then the new list would be [2, 2, 4]. Note that duplicate elements in lst1 that appear in lst2 are also duplicated in the new list. Associate the new list with the variable new_list, and don't forget to sort the new list.
+<details><summary>answer:key:</summary>
+
+```python
+new_list = []
+for val1 in lst1:
+	for val2 in lst2:
+		if val1 == val2:
+			new_list.append(val1)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 7.7 Processing Lists
+<details><summary>51210</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable temps that refers to a list, all of whose elements refer to values of type float, representing temperature data, compute the average temperature and assign it to a variable named avg_temp. Besides temps and avg_temp, you may use two other variables -- k and total.
+<details><summary>answer:key:</summary>
+
+```python
+k = 0
+total = 0
+
+while k < len(temps):
+	total += temps[k]
+
+	k += 1
+
+avg_temp = total / len(temps)
+```
+</details></details>
+
+<details><summary>51219</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; A list named parking_tickets has been defined to be the number of parking tickets given out by the city police each day since the beginning of the current year. (Thus, the first element of the list contains the number of tickets given on January 1; the last element contains the number of tickets given today.) Write some code that associates most_tickets with the largest value found in parking_tickets. You may, if you wish, use one additional variable, k.
+<details><summary>answer:key:</summary>
+
+```python
+most_tickets = 0
+
+for k in parking_tickets:
+	if most_tickets < k:
+		most_tickets = k
+```
+</details></details>
+
+<details><summary>51263</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Associate the sum of the non-negative values in the list numbers with the variable sum.
+<details><summary>answer:key:</summary>
+
+```python
+sum = 0
+
+for value in numbers:
+	if value > 0:
+		sum += value
+```
+</details></details>
+
+<details><summary>51150</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume that print_list is a function that expects one parameter, a list. The function prints the contents of the list; it does not return a value. Assume that inventory is a list, each of whose elements is an int. Write a statement that prints the contents of the list inventory by calling the function print_list.
+<details><summary>answer:key:</summary>
+
+```python
+print_list(inventory)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 7.9 Tuples
+<details><summary>51700</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement that associates t with the empty tuple.
+<details><summary>answer:key:</summary>
+
+```python
+t = ()
+```
+</details></details>
+
+<details><summary>51701</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement that associates t with a tuple that contains the following elements: 42, 56, 7 .
+<details><summary>answer:key:</summary>
+
+```python
+t = (42, 56, 7)
+```
+</details></details>
+
+<details><summary>51702</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that t has already been defined and refers to a tuple, write an expression whose value is the tuple's length.
+<details><summary>answer:key:</summary>
+
+```python
+len(t)
+```
+</details></details>
+
+<details><summary>51703</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write an expression that evaluates to the value of the first element of the tuple that t refers to.
+<details><summary>answer:key:</summary>
+
+```python
+t[0]
+```
+</details></details>
+
+<details><summary>51704</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that t refers to a tuple, write a statement that assigns the value of its first element to k.
+<details><summary>answer:key:</summary>
+
+```python
+k = t[0]
+```
+</details></details>
+
+<details><summary>51707</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that play_list has been defined and refers to a list, write a statement that associates t with a tuple containing the same elements as play_list.
+<details><summary>answer:key:</summary>
+
+```python
+t = tuple(play_list)
+```
+</details></details>
+
+<details><summary>51007</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable t that is associated with a tuple whose elements are numbers, write some statements that use a while loop to count the number of times the first element of the tuple appears in the rest of the tuple, and associate that number with the variable repeats. Thus if the tuple contains (1,6,5,7,1,3,4,1), then repeats would be assigned the value 2 because after the first "1" there are two more "1"s.
+<details><summary>answer:key:</summary>
+
+```python
+repeats = 0
+if len(t) > 0:
+	first = t[0]
+
+	index = 1
+
+	while index < len(t):
+		if t[index] == first:
+			repeats += 1
+
+		index += 1
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; MPL Extra: more list creation
+<details><summary>51262</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given the list my_list containing integers, create a list consisting of all the even elements of my_list. Associate the new list with the variable new_list.
+<details><summary>answer:key:</summary>
+
+```python
+new_list = []
+
+for value in my_list:
+	if value % 2 == 0:
+		new_list.append(value)
+```
+</details></details>
 
 ### Chapter 8 More About Strings
 #### &nbsp;&nbsp;&nbsp;&nbsp; 8.1 Basic String Operations
