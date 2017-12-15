@@ -40,6 +40,141 @@ Turing
 ### Chapter 3 Decision Structures and Boolean Logic
 
 ### Chapter 4 Repetition Structures
+#### &nbsp;&nbsp;&nbsp;&nbsp; 4.2 The while Loop: a Condition-Controlled Loop
+<details><summary>51180</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Use the variables k and total to write a while loop that computes the sum of the squares of the first 50 counting numbers, and associates that value with total. Thus your code should associate 1*1 + 2*2 + 3*3 +... + 49*49 + 50*50 with total. Use no variables other than k and total. Instructor Notes: Note: You must use a while statement.
+<details><summary>answer:key:</summary>
+
+```python
+k = 1
+total = 0
+while k < 51:
+    total += k ** 2
+    k += 1
+```
+</details></details>
+
+<details><summary>51181</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given that n refers to a positive int use a while loop to compute the sum of the cubes of the first n counting numbers, and associate this value with total. Use no variables other than n, k, and total.
+<details><summary>answer:key:</summary>
+
+```python
+k = 0
+total = 0
+while k < n:
+	total += (k + 1) ** 3
+	k += 1
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 4.3 The for Loop: a Count-Controlled Loop
+<details><summary>51176</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Use two variables k and total to write a for loop to compute the sum of the squares of the first 50 counting numbers, and store this value in total. Thus, your code should put 1*1 + 2*2 + 3*3 +... + 49*49 + 50*50 into total. Use no variables other than k and total.
+<details><summary>answer:key:</summary>
+
+```python
+total = 0
+for k in range(0, 50):
+	total += (k + 1) ** 2
+```
+</details></details>
+
+<details><summary>51259</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Associate the average of the numbers from 1 to n (where n is a positive integer value) with the variable avg.
+<details><summary>answer:key:</summary>
+
+```python
+avg = 0
+for i in range(1, n + 1):
+	avg += i
+
+	if i == n:
+		avg /= i
+```
+</details></details>
+
+<details><summary>51250</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Assume there is a variable, h already associated with a positive integer value. Write the code necessary to compute the sum of the first h perfect squares, starting with 1. (A perfect square is an integer like 9, 16, 25, 36 that is equal to the square of another integer (in this case 3*3, 4*4, 5*5, 6*6 respectively).) Associate the sum you compute with the variable q. For example, if h is 4, you would assign 30 to q because the first 4 perfect squares (starting with 1) are: 1, 4, 9, 16 and 30==1+4+9+16.
+<details><summary>answer:key:</summary>
+
+```python
+q = 0
+for i in range(1, h + 1):
+	q += i ** 2
+```
+</details></details>
+
+<details><summary>51286</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; An arithmetic progression is a sequence of numbers in which the distance (or difference) between any two successive numbers if the same. This in the sequence 1, 3, 5, 7, ..., the distance is 2 while in the sequence 6, 12, 18, 24, ..., the distance is 6. Given the positive integer distance and the positive integer n, associate the variable sum with the sum of the elements of the arithmetic progression from 1 to n with distance distance. For example, if distance is 2 and n is 10, then sum would be associated with 25 because 1+3+5+7+9 = 25.
+<details><summary>answer:key:</summary>
+
+```python
+sum = 0
+for i in range(1, n + 1, distance):
+	sum += i
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 4.4 Calculating a Running Total
+<details><summary>51094</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Given a variable bridge_players, write a statement that increases its value by 4.
+<details><summary>answer:key:</summary>
+
+```python
+bridge_players += 4
+```
+</details></details>
+
+<details><summary>51189</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a statement that increments total by the value associated with amount. That is, add the value associated with amount to that associated with total and assign the result to total.
+<details><summary>answer:key:</summary>
+
+```python
+total += amount
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 4.5 Sentinels
+<details><summary>51097</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Write a loop that reads strings from standard input, where the string is either "duck" or "goose". The loop terminates when "goose" is read in. After the loop, your code should print out the number of "duck" strings that were read. Instructor Notes: 1. When you input the string, do not use a prompt message. To input the string use: variable = input() 2. When you print the final result, only print the number of ducks. Do not print any text with the result.
+<details><summary>answer:key:</summary>
+
+```python
+ducks = 0
+
+strings = input()
+while strings != "goose":
+	ducks += 1
+	strings = input()
+
+print(ducks)
+```
+</details></details>
+
+#### &nbsp;&nbsp;&nbsp;&nbsp; 4.6 Input Validation Loops
+<details><summary>51135</summary>
+
+###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; You have a unique ID number, which is represented by the variable id, containing a string of numbers. Write a program that continuously takes strings to standard input. If the string is not your ID number, print "This is not your ID number." If it is, print "This is your ID number: " followed by the number, and terminate the loop.
+<details><summary>answer:key:</summary>
+
+```python
+while input() != id:
+	print("This is not your ID number.")
+else:
+	print("This is your ID number:", id)
+```
+</details></details>
+
+<details><summary>51136</summary>
 
 ### Chapter 5 Functions
 #### &nbsp;&nbsp;&nbsp;&nbsp; 5.2 Defining and Calling a Function
