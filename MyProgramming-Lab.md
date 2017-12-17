@@ -39,6 +39,7 @@ Turing
 
 ### Chapter 3 Decision Structures and Boolean Logic
 
+
 ### Chapter 4 Repetition Structures
 #### &nbsp;&nbsp;&nbsp;&nbsp; 4.2 The while Loop: a Condition-Controlled Loop
 <details><summary>51180</summary>
@@ -173,8 +174,6 @@ else:
 	print("This is your ID number:", id)
 ```
 </details></details>
-
-<details><summary>51136</summary>
 
 ### Chapter 5 Functions
 #### &nbsp;&nbsp;&nbsp;&nbsp; 5.2 Defining and Calling a Function
